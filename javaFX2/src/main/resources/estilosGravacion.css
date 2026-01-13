@@ -1,0 +1,155 @@
+/* ====== GENERAL ====== */
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-background-color: #F5F5DC; /* Fondo beige */
+}
+
+/* ====== ENCABEZADO ====== */
+.header {
+    -fx-background-color: #FFFFFF; /* Contenedor blanco */
+    -fx-border-color: #8B4513;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 10;
+
+}
+
+.header-title {
+    -fx-font-size: 20px;
+    -fx-text-fill: #228B22; /* Verde bosque */
+    -fx-font-weight: bold;
+}
+
+.header-user {
+    -fx-font-size: 14px;
+    -fx-text-fill: #000000;
+    -fx-font-weight: bold;
+}
+
+.header-role {
+    -fx-font-size: 12px;
+    -fx-text-fill: #757575;
+}
+
+.exit-button {
+    -fx-background-color: #8B0000; /* Rojo oscuro */
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-padding: 5 15 5 15;
+}
+
+/* ====== MENÚ LATERAL ====== */
+.sidebar {
+    -fx-background-color: #FFFFFF; /* Fondo negro */
+    -fx-padding: 10;
+    -fx-border-color: #8B4513;
+}
+
+.sidebar-button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #000000;
+    -fx-font-size: 13px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-border-color: transparent;
+    -fx-pref-width: 140;
+    -fx-padding: 8 10 8 10;
+}
+
+.sidebar-button:hover {
+    -fx-background-color: #228B22; /* Verde bosque */
+    -fx-text-fill: #FFFFFF;
+    -fx-background-radius: 5;
+}
+
+/* ====== SECCIONES ====== */
+.section-title {
+    -fx-font-size: 16px;
+    -fx-text-fill: #8B4513; /* Marrón russet */
+    -fx-font-weight: bold;
+}
+
+/* ====== VISTA PREVIA ====== */
+.preview-section {
+    -fx-padding: 10;
+}
+
+.preview-pane {
+    -fx-background-color: #000000;
+    -fx-border-color: #757575;
+    -fx-border-width: 1;
+    -fx-background-radius: 5;
+}
+
+.preview-label {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+/* ====== CONTROLES ====== */
+.control-section {
+    -fx-padding: 10;
+    -fx-background-color: #FFFFFF; /* Contenedor blanco */
+    -fx-background-radius: 5;
+}
+
+.control-button {
+    -fx-font-size: 13px;
+    -fx-background-radius: 5;
+    -fx-padding: 5 15 5 15;
+}
+
+.control-button.start {
+    -fx-background-color: #228B22;
+    -fx-text-fill: #FFFFFF;
+}
+
+.control-button.stop {
+    -fx-background-color: #000000;
+    -fx-text-fill: #FFFFFF;
+}
+
+.voice-status {
+    -fx-background-color: #228B22;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-padding: 5;
+    -fx-background-radius: 5;
+}
+
+.voice-hint {
+    -fx-font-size: 12px;
+    -fx-text-fill: #757575;
+}
+
+/* ====== GRABACIONES ====== */
+.recordings-section {
+    -fx-padding: 10;
+}
+
+.recording-item {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #757575;
+    -fx-border-width: 1;
+    -fx-padding: 5;
+    -fx-spacing: 10;
+    -fx-background-radius: 5;
+}
+
+.recording-label {
+    -fx-text-fill: #000000;
+    -fx-font-size: 12px;
+}
+
+.recording-button {
+    -fx-font-size: 12px;
+    -fx-background-color: #EEEEEE;
+    -fx-text-fill: #000000;
+    -fx-background-radius: 5;
+    -fx-padding: 3 10 3 10;
+}
+
+.recording-button:hover {
+    -fx-background-color: #757575;
+    -fx-text-fill: #FFFFFF;
+}

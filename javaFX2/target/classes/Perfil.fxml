@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="663.0" prefWidth="860.0" stylesheets="@estilosInicio.css" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.12" fx:controller="org.example.javafx2.PerfilControler">
+
+    <!-- Panel lateral reutilizable -->
+    <left>
+        <fx:include source="PanelLateral.fxml" />
+    </left>
+
+    <!-- Encabezado -->
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="20" style="-fx-padding: 20; -fx-background-color: #f0f0f0;">
+            <StackPane alignment="CENTER">
+                <ImageView fx:id="fotoPerfil" fitHeight="60" fitWidth="60" preserveRatio="true" />
+            </StackPane>
+            <VBox>
+                <Label fx:id="nombreUsuarioLabel" style="-fx-font-size: 18px; -fx-font-weight: bold;" />
+                <Label style="-fx-font-size: 14px;" text="Maestro Artesano - Canarias" />
+            </VBox>
+            <Button fx:id="btnEditar" onAction="#activarEdicion" style="-fx-background-color: #4CAF50; -fx-text-fill: white;" text="Editar Perfil" />
+        </HBox>
+    </top>
+
+    <!-- Contenido principal -->
+    <center>
+        <TabPane fx:id="perfilTabs" style="-fx-padding: 20;" tabClosingPolicy="UNAVAILABLE">
+            <Tab text="Información">
+                <GridPane hgap="10" prefHeight="266.0" prefWidth="610.0" vgap="10">
+                    <Label text="Nombre completo:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                    <TextField fx:id="nombreField" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+                    <Label text="Correo electrónico:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                    <TextField fx:id="emailField" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                    <Label text="Ubicación:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+                    <TextField fx:id="ubicacionField" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                    <Label text="Especialidad:" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+                    <ComboBox fx:id="especialidadBox" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+                    <Label text="Biografía:" GridPane.columnIndex="0" GridPane.rowIndex="4" />
+                    <TextArea fx:id="biografiaArea" prefRowCount="4" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+               <columnConstraints>
+                  <ColumnConstraints />
+                  <ColumnConstraints />
+               </columnConstraints>
+               <rowConstraints>
+                  <RowConstraints />
+                  <RowConstraints />
+                  <RowConstraints />
+                  <RowConstraints />
+                  <RowConstraints />
+               </rowConstraints>
+                </GridPane>
+            </Tab>
+
+            <Tab text="Técnicas">
+                <VBox spacing="10">
+                    <Label text="Técnicas documentadas:" />
+                    <ListView fx:id="tecnicasList" />
+                </VBox>
+            </Tab>
+
+            <Tab text="Reacciones">
+                <VBox spacing="10">
+                    <Label text="Reacciones recibidas:" />
+                    <ListView fx:id="reaccionesList" />
+                </VBox>
+            </Tab>
+        </TabPane>
+    </center>
+
+    <!-- Botones inferiores -->
+    <bottom>
+        <HBox alignment="CENTER_RIGHT" spacing="10" style="-fx-padding: 10;">
+            <Button fx:id="btnGuardar" onAction="#guardarPerfil" text="Guardar" />
+        </HBox>
+    </bottom>
+</BorderPane>

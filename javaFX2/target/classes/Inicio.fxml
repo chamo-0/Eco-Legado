@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+<?import javafx.fxml.FXMLLoader?>
+
+<BorderPane prefHeight="663.0" prefWidth="860.0" styleClass="root" stylesheets="@estilosInicio.css"
+            xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.javafx2.InicioControler">
+
+    <!-- Panel lateral reutilizable -->
+    <left>
+        <fx:include source="PanelLateral.fxml"/>
+    </left>
+
+    <!-- Encabezado -->
+    <top>
+        <Pane prefHeight="74.0" prefWidth="860.0" styleClass="pane">
+            <children>
+                <ImageView fitHeight="59.0" fitWidth="53.0" layoutX="23.0" layoutY="11.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@descarga.png"/>
+                    </image>
+                </ImageView>
+                <Label layoutX="83.0" layoutY="28.0" styleClass="section-title" text="Eco Legado"/>
+                <Label fx:id="nombreUsuarioLabel" layoutX="589.0" layoutY="16.0" text="..."/>
+                <Label layoutX="582.0" layoutY="37.0" styleClass="subtitle" text="Maestro Artesano"/>
+                <Button fx:id="btnSalir" layoutX="712.0" layoutY="21.0" onAction="#irALogin" text="Salir"/>
+            </children>
+        </Pane>
+    </top>
+
+    <!-- Contenido principal -->
+    <center>
+        <AnchorPane>
+            <children>
+                <!-- Título de sección -->
+                <Pane layoutX="0.0" layoutY="0.0" prefHeight="30.0" prefWidth="709.0" styleClass="pane">
+                    <children>
+                        <Label layoutX="6.0" layoutY="6.0" styleClass="section-title" text="Inicio"/>
+                    </children>
+                </Pane>
+
+                <!-- Bienvenida -->
+                <Label layoutX="8.0" layoutY="39.0" styleClass="welcome-title" text="Bienvenido a Eco Legado"/>
+                <Label layoutX="8.0" layoutY="66.0" styleClass="welcome-subtext" text="Preserva y Comparte Técnicas Artesanales">
+                    <font>
+                        <Font size="8.0"/>
+                    </font>
+                </Label>
+
+                <!-- Técnicas destacadas -->
+                <VBox layoutX="8.0" layoutY="100.0" spacing="10.0">
+                    <children>
+                        <Label styleClass="section-title" text="Técnicas destacadas"/>
+
+                        <!-- Técnica 1 -->
+                        <HBox spacing="10" styleClass="tech-box">
+                            <children>
+                                <VBox spacing="2">
+                                    <children>
+                                        <Label styleClass="tech-label" text="Técnica 1"/>
+                                        <Label styleClass="tech-label" text="textil - 2000 visitas"/>
+                                    </children>
+                                </VBox>
+                                <ProgressBar prefWidth="150.0" progress="0.8" styleClass="progress-bar"/>
+                                <Label styleClass="tech-label" text="80%"/>
+                            </children>
+                        </HBox>
+
+                        <!-- Técnica 2 -->
+                        <HBox spacing="10" styleClass="tech-box">
+                            <children>
+                                <VBox spacing="2">
+                                    <children>
+                                        <Label styleClass="tech-label" text="Técnica 2"/>
+                                        <Label styleClass="tech-label" text="cerámica - 200 visitas"/>
+                                    </children>
+                                </VBox>
+                                <ProgressBar prefWidth="150.0" progress="0.7" styleClass="progress-bar"/>
+                                <Label styleClass="tech-label" text="70%"/>
+                            </children>
+                        </HBox>
+
+                        <!-- Técnica 3 -->
+                        <HBox spacing="10" styleClass="tech-box">
+                            <children>
+                                <VBox spacing="2">
+                                    <children>
+                                        <Label styleClass="tech-label" text="Técnica 3"/>
+                                        <Label styleClass="tech-label" text="carpintería - 300 visitas"/>
+                                    </children>
+                                </VBox>
+                                <ProgressBar prefWidth="150.0" progress="0.6" styleClass="progress-bar"/>
+                                <Label styleClass="tech-label" text="60%"/>
+                            </children>
+                        </HBox>
+                    </children>
+                </VBox>
+
+                <!-- Actividad Reciente -->
+                <VBox layoutX="228.0" layoutY="425.0" spacing="10.0" styleClass="activity-box">
+                    <children>
+                        <Label styleClass="section-title" text="Actividad Reciente"/>
+                        <HBox spacing="10">
+                            <children>
+                                <Label text="📝"/>
+                                <Label styleClass="activity-label" text="Nueva Técnica Documentada: Técnica de tejido en palma"/>
+                            </children>
+                        </HBox>
+                        <HBox spacing="10">
+                            <children>
+                                <Label text="📝"/>
+                                <Label styleClass="activity-label" text="Nueva Técnica Documentada: Técnica de cerámica tradicional"/>
+                            </children>
+                        </HBox>
+                        <HBox spacing="10">
+                            <children>
+                                <Label text="🏆"/>
+                                <Label styleClass="activity-label" text="Logro Desbloqueado: Maestro Documentador"/>
+                            </children>
+                        </HBox>
+                    </children>
+                </VBox>
+
+                <!-- Logros Recientes -->
+                <VBox layoutX="529.0" layoutY="201.0" spacing="10.0" styleClass="achievement-box">
+                    <children>
+                        <Label styleClass="section-title" text="Logros Recientes"/>
+                        <HBox spacing="10">
+                            <children>
+                                <Label text="🏅"/>
+                                <Label styleClass="achievement-label" text="Maestro Documentador"/>
+                            </children>
+                        </HBox>
+                        <HBox spacing="10">
+                            <children>
+                                <Label text="🏅"/>
+                                <Label styleClass="achievement-label" text="Técnico Documentador"/>
+                            </children>
+                        </HBox>
+                    </children>
+                </VBox>
+            </children>
+        </AnchorPane>
+    </center>
+</BorderPane>

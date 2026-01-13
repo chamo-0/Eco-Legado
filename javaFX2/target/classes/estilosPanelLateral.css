@@ -1,0 +1,32 @@
+/* Panel lateral completo */
+.panel-lateral {
+    -fx-background-color: #f5f5f5;
+    -fx-padding: 20;
+    -fx-spacing: 15;
+}
+
+/* Botones del menú */
+.boton-menu {
+    -fx-background-color: transparent;
+    -fx-text-fill: #333;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-alignment: CENTER_LEFT;
+    -fx-padding: 10 15;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-graphic-text-gap: 10;
+}
+
+/* Botón activo (por ejemplo, Inicio) */
+.boton-menu-activo {
+    -fx-background-color: #4CAF50;
+    -fx-text-fill: white;
+}
+
+/* Íconos (si usas ImageView o FontAwesome) */
+.icono-menu {
+    -fx-fit-width: 20;
+    -fx-fit-height: 20;
+    -fx-preserve-ratio: true;
+}

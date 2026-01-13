@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.fxml.FXMLLoader?>
+
+<BorderPane prefHeight="663.0" prefWidth="860.0" styleClass="root" stylesheets="@estilosGravacion.css"
+            xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="org.example.javafx2.GrabacionControler">
+
+    <!-- Panel lateral reutilizable -->
+    <left>
+        <fx:include source="PanelLateral.fxml"/>
+    </left>
+
+    <!-- Encabezado -->
+    <top>
+        <Pane prefHeight="74.0" prefWidth="860.0" styleClass="header">
+            <children>
+                <ImageView fitHeight="59.0" fitWidth="53.0" layoutX="23.0" layoutY="11.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@descarga.png"/>
+                    </image>
+                </ImageView>
+                <Label layoutX="83.0" layoutY="28.0" styleClass="header-title" text="Eco Legado"/>
+                <Label fx:id="nombreUsuarioLabel" layoutX="589.0" layoutY="16.0" styleClass="header-user" text="..."/>
+                <Label layoutX="582.0" layoutY="37.0" styleClass="header-role" text="Maestro Artesano"/>
+                <Button fx:id="btnSalir" layoutX="712.0" layoutY="21.0" onAction="#irALogin" text="Salir"/>
+            </children>
+        </Pane>
+    </top>
+
+    <!-- Contenido principal -->
+    <center>
+        <AnchorPane>
+            <children>
+                <!-- Vista Previa -->
+                <VBox layoutX="10.0" layoutY="30.0" prefWidth="400.0" spacing="10.0" styleClass="preview-section">
+                    <children>
+                        <Label styleClass="section-title" text="Vista Previa"/>
+                        <Pane prefHeight="200.0" prefWidth="400.0" styleClass="preview-pane">
+                            <children>
+                                <Label layoutX="160.0" layoutY="90.0" styleClass="preview-label" text="Cámara Principal"/>
+                            </children>
+                        </Pane>
+                    </children>
+                </VBox>
+
+                <!-- Controles -->
+                <VBox layoutX="430.0" layoutY="30.0" prefHeight="212.0" prefWidth="220.0" spacing="10.0" styleClass="control-section">
+                    <children>
+                        <Label styleClass="section-title" text="Controles"/>
+                        <HBox spacing="10.0">
+                            <children>
+                                <Button styleClass="control-button start" text="Iniciar"/>
+                                <Button styleClass="control-button stop" text="Detener"/>
+                            </children>
+                        </HBox>
+                        <Label styleClass="voice-status" text="Control de voz activo"/>
+                        <Label styleClass="voice-hint" text="Di 'Iniciar', 'detener', 'pausar' o 'Reanudar'" wrapText="true"/>
+                    </children>
+                </VBox>
+
+                <!-- Grabaciones Recientes -->
+                <VBox layoutX="10.0" layoutY="280.0" spacing="10.0" styleClass="recordings-section">
+                    <children>
+                        <Label styleClass="section-title" text="Grabaciones Recientes"/>
+                        <VBox spacing="5.0">
+                            <children>
+                                <HBox spacing="10.0" styleClass="recording-item">
+                                    <children>
+                                        <Label styleClass="recording-label" text="15:30 - 2023/10/04"/>
+                                        <Label styleClass="recording-label" text="técnica de tejido básico"/>
+                                        <Button styleClass="recording-button" text="👁 Ver"/>
+                                        <Button styleClass="recording-button" text="⬇ Descargar"/>
+                                        <Button styleClass="recording-button" text="🗑 Eliminar"/>
+                                    </children>
+                                </HBox>
+                                <!-- Puedes repetir HBox para más grabaciones -->
+                            </children>
+                        </VBox>
+                    </children>
+                </VBox>
+            </children>
+        </AnchorPane>
+    </center>
+</BorderPane>

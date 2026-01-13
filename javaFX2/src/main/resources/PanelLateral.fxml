@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox fx:id="panelLateral" alignment="TOP_LEFT" prefHeight="156.0" prefWidth="200" spacing="15" styleClass="panel-lateral" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.12" fx:controller="org.example.javafx2.PanelLateralControler">
+
+    <Button onAction="#irInicio" prefHeight="26.0" prefWidth="200.0" styleClass="boton-menu boton-menu-activo" text="Inicio" />
+
+    <Button onAction="#irGrabacion" prefHeight="26.0" prefWidth="201.0" styleClass="boton-menu" text="Grabar Video" />
+
+    <Button onAction="#irBiblioteca" prefHeight="26.0" prefWidth="200.0" styleClass="boton-menu" text="Biblioteca de Técnicas" />
+
+    <Button onAction="#irComunidad" prefHeight="26.0" prefWidth="201.0" styleClass="boton-menu" text="Buscar Comunidad" />
+
+    <Button onAction="#irCaptura" prefHeight="26.0" prefWidth="202.0" styleClass="boton-menu" text="Captura Técnica" />
+
+    <Button onAction="#irEditor" prefHeight="26.0" prefWidth="208.0" styleClass="boton-menu" text="Editor Multimedia" />
+
+    <Button onAction="#irPerfil" prefHeight="26.0" prefWidth="201.0" styleClass="boton-menu" text="Mi Perfil" />
+</VBox>

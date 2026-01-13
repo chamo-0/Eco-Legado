@@ -1,0 +1,72 @@
+/* ====== FONDO GENERAL ====== */
+.root {
+    -fx-background-color: #228B22; /* Beige */
+    -fx-font-family: "Segoe UI", sans-serif;
+}
+
+/* ====== CONTENEDOR PRINCIPAL ====== */
+.login-box {
+    -fx-background-color: #FFFFFF; /* Blanco */
+    -fx-background-radius: 10;
+    -fx-border-color: #757575;
+    -fx-border-width: 1;
+    -fx-padding: 20;
+}
+
+/* ====== TÍTULOS ====== */
+.login-title {
+    -fx-font-size: 24px;
+    -fx-text-fill: #228B22; /* Verde bosque */
+    -fx-font-weight: bold;
+}
+
+.login-subtitle {
+    -fx-font-size: 14px;
+    -fx-text-fill: #8B4513; /* Marrón russet */
+}
+
+/* ====== CAMPOS DE TEXTO ====== */
+.input-label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #228B22;
+    -fx-font-weight: bold;
+}
+
+.input-field {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #757575;
+    -fx-border-radius: 5;
+    -fx-padding: 5;
+    -fx-font-size: 13px;
+}
+
+/* ====== CHECKBOX ====== */
+.checkbox {
+    -fx-text-fill: #000000;
+    -fx-font-size: 12px;
+}
+
+/* ====== BOTÓN DE ENTRAR ====== */
+.login-button {
+    -fx-background-color: #228B22;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-font-size: 14px;
+    -fx-padding: 5 15 5 15;
+}
+
+.login-button:hover {
+    -fx-background-color: #1e7a1e;
+}
+
+/* ====== ENLACES ====== */
+.link {
+    -fx-text-fill: #8B4513;
+    -fx-font-size: 12px;
+    -fx-underline: true;
+}
+
+.link:hover {
+    -fx-text-fill: #D2691E; /* Cocoa brown */
+}

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="631.0" prefWidth="656.0" styleClass="root" stylesheets="@estilosLogin.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.javafx2.LoginControler">
+
+    <children>
+        <Pane layoutX="99.0" layoutY="29.0" prefHeight="516.0" prefWidth="465.0" styleClass="login-box">
+            <children>
+                <ImageView fitHeight="74.0" fitWidth="62.0" layoutX="202.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@descarga.png" />
+                    </image>
+                </ImageView>
+
+                <Label layoutX="174.0" layoutY="86.0" styleClass="login-title" text="Eco Legado" />
+                <Label layoutX="111.0" layoutY="138.0" styleClass="login-subtitle" text="Sistema de Gestión Artesanal Sostenible" />
+
+                <Label layoutX="34.0" layoutY="211.0" styleClass="input-label" text="Usuario" />
+                <TextField fx:id="usuarioField" layoutX="36.0" layoutY="246.0" prefHeight="25.0" prefWidth="398.0" promptText="Ingresa tu usuario" styleClass="input-field">
+                    <tooltip>
+                        <Tooltip text="Escribe tu nombre de usuario registrado." />
+                    </tooltip>
+                </TextField>
+
+                <Label layoutX="34.0" layoutY="277.0" styleClass="input-label" text="Contraseña" />
+                <PasswordField fx:id="contrasenaField" layoutX="36.0" layoutY="297.0" prefHeight="25.0" prefWidth="398.0" promptText="Ingresa tu contraseña" styleClass="input-field">
+                    <tooltip>
+                        <Tooltip text="Escribe tu contraseña. Recuerda que distingue mayúsculas." />
+                    </tooltip>
+                </PasswordField>
+
+                <CheckBox fx:id="recordarmeCheck" layoutX="36.0" layoutY="350.0" styleClass="checkbox" text="Recuérdame">
+                    <tooltip>
+                        <Tooltip text="Marca esta opción si quieres que tu usuario se recuerde en el próximo inicio." />
+                    </tooltip>
+                </CheckBox>
+
+                <Button fx:id="btnEntrar" layoutX="104.0" layoutY="379.0" onAction="#irAInicio" prefHeight="25.0" prefWidth="258.0" styleClass="login-button" text="Entrar">
+                    <tooltip>
+                        <Tooltip text="Haz clic para iniciar sesión si ya estás registrado." />
+                    </tooltip>
+                </Button>
+
+                <Hyperlink layoutX="157.0" layoutY="431.0" onAction="#registrarse" styleClass="link" text="¿Primera vez aquí? Regístrate">
+                    <tooltip>
+                        <Tooltip text="Haz clic para crear una cuenta nueva." />
+                    </tooltip>
+                </Hyperlink>
+                <Hyperlink layoutX="163.0" layoutY="453.0" onAction="#recuperarContrasena" styleClass="link" text="¿Olvidaste tu contraseña?" />
+            </children>
+        </Pane>
+    </children>
+</AnchorPane>

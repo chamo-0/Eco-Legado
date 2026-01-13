@@ -1,0 +1,108 @@
+/* ====== GENERAL ====== */
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-background-color: #F5F5DC; /* Fondo beige */
+}
+
+/* ====== ENCABEZADO ====== */
+.pane {
+    -fx-background-color: #FFFFFF; /* Contenedor blanco */
+    -fx-border-color: #8B4513;
+    -fx-border-width: 0 0 1 0;
+    -fx-padding: 10;
+}
+
+.label {
+    -fx-text-fill: #000000;
+}
+
+/* ====== TÍTULOS ====== */
+.section-title {
+    -fx-font-size: 18px;
+    -fx-text-fill: #228B22; /* Verde bosque */
+    -fx-font-weight: bold;
+
+}
+
+.subtitle {
+    -fx-font-size: 12px;
+    -fx-text-fill: #757575;
+
+}
+
+/* ====== MENÚ LATERAL ====== */
+.vbox {
+    -fx-background-color: #FFFFFF; /* Fondo negro */
+    -fx-padding: 10;
+    -fx-border-color: #8B4513;
+}
+
+.vbox .button {
+    -fx-background-color: transparent;
+    -fx-text-fill: #000000;
+    -fx-font-size: 13px;
+    -fx-alignment: CENTER_LEFT;
+    -fx-border-color: transparent;
+    -fx-pref-width: 140;
+    -fx-padding: 8 10 8 10;
+}
+
+.vbox .button:hover {
+    -fx-background-color: #228B22;
+    -fx-text-fill: #FFFFFF;
+    -fx-background-radius: 5;
+}
+
+/* ====== BIENVENIDA ====== */
+.welcome-title {
+    -fx-font-size: 16px;
+    -fx-text-fill: #8B4513; /* Marrón russet */
+    -fx-font-weight: bold;
+}
+
+.welcome-subtext {
+    -fx-font-size: 10px;
+    -fx-text-fill: #757575;
+}
+
+/* ====== TÉCNICAS DESTACADAS ====== */
+.tech-box {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #757575;
+    -fx-border-width: 1;
+    -fx-background-radius: 5;
+    -fx-padding: 5;
+}
+
+.tech-label {
+    -fx-text-fill: #000000;
+    -fx-font-size: 12px;
+}
+
+.progress-bar {
+    -fx-accent: #228B22;
+}
+
+/* ====== ACTIVIDAD Y LOGROS ====== */
+.activity-box, .achievement-box {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #757575;
+    -fx-border-width: 1;
+    -fx-background-radius: 5;
+    -fx-padding: 5;
+    -fx-spacing: 10;
+}
+
+.activity-label, .achievement-label {
+    -fx-text-fill: #000000;
+    -fx-font-size: 12px;
+}
+
+/* ====== BOTÓN SALIR ====== */
+#btnSalir {
+    -fx-background-color: #8B0000; /* Rojo oscuro */
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5;
+    -fx-padding: 5 15 5 15;
+}
